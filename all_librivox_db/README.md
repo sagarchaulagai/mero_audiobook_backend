@@ -16,7 +16,7 @@ Requires Python **3.10+** with SQLite FTS4/unicode61 support. No pip packages or
 keys are needed. Run from the repository root:
 
 ```powershell
-python backend/build_catalog.py
+python all_librivox_db/build_catalog.py
 ```
 
 Outputs:
@@ -44,7 +44,7 @@ its recognized “Audiobooks could not be found” response.
 Existing output files are protected by default. Rebuild explicitly with:
 
 ```powershell
-python backend/build_catalog.py --force
+python all_librivox_db/build_catalog.py --force
 ```
 
 For a fresh API snapshot, choose a new cache directory as well:
